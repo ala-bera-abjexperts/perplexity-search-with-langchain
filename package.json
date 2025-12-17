@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx env-cmd -f .env.dev npx tsx ./src/index.ts",
+    "search": "npx env-cmd -f .env.dev npx tsx ./src/libs/perplexity/index.ts"
   },
   "keywords": [],
   "author": "",
@@ -13,7 +15,15 @@
     "@langchain/classic": "^1.0.6",
     "@langchain/community": "^1.1.0",
     "@langchain/core": "^1.1.6",
+    "@langchain/ollama": "^1.1.0",
     "@langchain/openai": "^1.2.0",
-    "langchain": "^1.2.1"
+    "@perplexity-ai/perplexity_ai": "^0.18.1",
+    "langchain": "^1.2.1",
+    "ts-node": "^10.9.2",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "typescript": "^5.9.3"
   }
 }
